@@ -378,3 +378,5 @@ AI tools were used for guidance in understanding some PHP concepts and solving p
 This assignment demonstrates the four main object-oriented programming concepts in PHP: encapsulation, inheritance, polymorphism, and abstraction.
 
 Each question includes a working program and tests to demonstrate its functionality.
+## GitHub Repository
+https://github.com/G-Abby11/dcit201-assignment2-php-22477371
